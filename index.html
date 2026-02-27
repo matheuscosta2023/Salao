@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bealla Capelli Studio - Salão de Cabeleireiro</title>
+    <meta name="description" content="Bella2 Capelli Studio - Salão de cabeleireiro com profissionais especializadas em cortes, coloração, tratamentos e penteados. Agende seu horário!">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Bealla Capelli</h1>
+                    <span>Studio</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#equipe" class="nav-link">Equipe</a></li>
+                    <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <a href="#agendamento" class="btn-agendar">Agendar Horário</a>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transforme seu visual com elegância</h1>
+            <p class="hero-subtitle">No Bella Capelli Studio, cada cliente é única e merece um atendimento personalizado com as melhores técnicas e produtos do mercado.</p>
+            <div class="hero-buttons">
+                <a href="#agendamento" class="btn btn-primary">Agendar Horário</a>
+                <a href="#servicos" class="btn btn-secondary">Nossos Serviços</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="salon-interior.webp" alt="Interior do Bella Capelli Studio">
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre o Bella Capelli Studio</h2>
+                <p>Há mais de 5 anos transformando sonhos em realidade</p>
+            </div>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h3>Nossa História</h3>
+                    <p>O Bella Capelli Studio nasceu do sonho de criar um espaço onde a beleza e o bem-estar se encontram. Fundado em 2019, nosso salão se tornou referência em cuidados capilares, oferecendo serviços de alta qualidade em um ambiente acolhedor e sofisticado.</p>
+                    
+                    <h3>Nossa Missão</h3>
+                    <p>Proporcionar uma experiência única de beleza e autoestima, utilizando as melhores técnicas e produtos do mercado, sempre com atendimento personalizado e profissional.</p>
+                    
+                    <div class="diferenciais">
+                        <div class="diferencial">
+                            <i class="fas fa-award"></i>
+                            <h4>Profissionais Qualificadas</h4>
+                            <p>Equipe especializada com formação continuada</p>
+                        </div>
+                        <div class="diferencial">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Produtos Premium</h4>
+                            <p>Utilizamos apenas produtos de alta qualidade</p>
+                        </div>
+                        <div class="diferencial">
+                            <i class="fas fa-heart"></i>
+                            <h4>Atendimento Personalizado</h4>
+                            <p>Cada cliente recebe atenção exclusiva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossos Serviços</h2>
+                <p>Cuidados completos para sua beleza</p>
+            </div>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Cortes Femininos e Masculinos</h3>
+                    <p>Cortes modernos e clássicos adaptados ao seu estilo e formato de rosto.</p>
+                    <span class="preco">A partir de R$ 80</span>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Coloração e Mechas</h3>
+                    <p>Técnicas avançadas de coloração, mechas, luzes e reflexos para realçar sua beleza.</p>
+                    <span class="preco">A partir de R$ 120</span>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Tratamentos Capilares</h3>
+                    <p>Hidratação, reconstrução, cauterização e outros tratamentos para cabelos saudáveis.</p>
+                    <span class="preco">A partir de R$ 60</span>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Penteados para Eventos</h3>
+                    <p>Penteados elegantes para casamentos, formaturas e ocasiões especiais.</p>
+                    <span class="preco">A partir de R$ 150</span>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Manicure e Pedicure</h3>
+                    <p>Cuidados completos para suas unhas com esmaltação tradicional e em gel.</p>
+                    <span class="preco">A partir de R$ 40</span>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Design de Sobrancelhas</h3>
+                    <p>Modelagem, depilação e design personalizado para valorizar seu olhar.</p>
+                    <span class="preco">A partir de R$ 35</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipe Section -->
+    <section id="equipe" class="equipe">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossa Equipe</h2>
+                <p>Profissionais especializadas e apaixonadas pelo que fazem</p>
+            </div>
+            <div class="equipe-grid">
+                <div class="membro-card">
+                    <div class="membro-foto">
+                        <img src="hairdresser1.jpg" alt="Marina Silva">
+                    </div>
+                    <div class="membro-info">
+                        <h3>Marina Silva</h3>
+                        <span class="cargo">Cabeleireira Sênior</span>
+                        <p>8 anos de experiência especializada em coloração e mechas. Formação em técnicas europeias de coloração.</p>
+                        <div class="especialidades">
+                            <span>Coloração</span>
+                            <span>Mechas</span>
+                            <span>Luzes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="membro-card">
+                    <div class="membro-foto">
+                        <img src="hairdresser2.jpg" alt="Ana Costa">
+                    </div>
+                    <div class="membro-info">
+                        <h3>Ana Costa</h3>
+                        <span class="cargo">Hair Stylist</span>
+                        <p>5 anos de experiência especializada em cortes modernos. Certificação em penteados para noivas.</p>
+                        <div class="especialidades">
+                            <span>Cortes Modernos</span>
+                            <span>Penteados</span>
+                            <span>Styling</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="membro-card">
+                    <div class="membro-foto">
+                        <img src="hairdresser3.jpg" alt="Juliana Santos">
+                    </div>
+                    <div class="membro-info">
+                        <h3>Juliana Santos</h3>
+                        <span class="cargo">Colorista Especializada</span>
+                        <p>6 anos de experiência em técnicas avançadas de coloração. Formação em produtos orgânicos.</p>
+                        <div class="especialidades">
+                            <span>Coloração Orgânica</span>
+                            <span>Balayage</span>
+                            <span>Ombré Hair</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="membro-card">
+                    <div class="membro-foto">
+                        <img src="hairdresser1.jpg" alt="Carla Oliveira">
+                    </div>
+                    <div class="membro-info">
+                        <h3>Carla Oliveira</h3>
+                        <span class="cargo">Especialista em Tratamentos</span>
+                        <p>4 anos de experiência em tratamentos capilares. Certificação em terapia capilar e tricologia.</p>
+                        <div class="especialidades">
+                            <span>Hidratação</span>
+                            <span>Reconstrução</span>
+                            <span>Cauterização</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="galeria" class="galeria">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galeria de Trabalhos</h2>
+                <p>Alguns dos nossos trabalhos mais recentes</p>
+            </div>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="salon-interior.webp" alt="Trabalho 1">
+                    <div class="galeria-overlay">
+                        <h4>Coloração Balayage</h4>
+                        <p>Por Marina Silva</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="hairdresser1.jpg" alt="Trabalho 2">
+                    <div class="galeria-overlay">
+                        <h4>Corte Moderno</h4>
+                        <p>Por Ana Costa</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="hairdresser2.jpg" alt="Trabalho 3">
+                    <div class="galeria-overlay">
+                        <h4>Penteado para Noiva</h4>
+                        <p>Por Ana Costa</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="hairdresser3.jpg" alt="Trabalho 4">
+                    <div class="galeria-overlay">
+                        <h4>Tratamento Capilar</h4>
+                        <p>Por Carla Oliveira</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <h2>O que nossos clientes dizem</h2>
+                <p>Experiências reais de quem confia no nosso trabalho</p>
+            </div>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Simplesmente perfeito! A Marina fez uma coloração incrível no meu cabelo. Saí de lá me sentindo uma nova pessoa!"</p>
+                    <div class="cliente">
+                        <strong>Maria Fernanda</strong>
+                        <span>Cliente há 2 anos</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"A Ana é uma artista! O penteado do meu casamento ficou exatamente como eu sonhava. Recomendo demais!"</p>
+                    <div class="cliente">
+                        <strong>Juliana Rodrigues</strong>
+                        <span>Noiva 2024</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Ambiente acolhedor e profissionais super qualificadas. Meu cabelo nunca esteve tão saudável!"</p>
+                    <div class="cliente">
+                        <strong>Carla Santos</strong>
+                        <span>Cliente há 3 anos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2>Entre em Contato</h2>
+                <p>Estamos prontas para cuidar da sua beleza</p>
+            </div>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua das Flores, 123<br>Centro, São Paulo - SP<br>CEP: 01234-567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 9 9999-9999</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 9h às 19h<br>Sábado: 8h às 17h<br>Domingo: Fechado</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@bellacapelli.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contato-form">
+                    <form id="agendamento">
+                        <h3>Agende seu Horário</h3>
+                        <div class="form-group">
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="servico" name="servico" required>
+                                <option value="">Selecione o serviço</option>
+                                <option value="corte">Corte</option>
+                                <option value="coloracao">Coloração</option>
+                                <option value="tratamento">Tratamento</option>
+                                <option value="penteado">Penteado</option>
+                                <option value="manicure">Manicure</option>
+                                <option value="sobrancelha">Sobrancelha</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select id="profissional" name="profissional">
+                                <option value="">Prefere alguma profissional?</option>
+                                <option value="marina">Marina Silva</option>
+                                <option value="ana">Ana Costa</option>
+                                <option value="juliana">Juliana Santos</option>
+                                <option value="carla">Carla Oliveira</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensagem" name="mensagem" placeholder="Observações (opcional)" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Solicitação</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3>Bella Capelli</h3>
+                        <span>Studio</span>
+                    </div>
+                    <p>Transformando sonhos em realidade através da beleza e do cuidado personalizado.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#equipe">Equipe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Cortes</a></li>
+                        <li><a href="#servicos">Coloração</a></li>
+                        <li><a href="#servicos">Tratamentos</a></li>
+                        <li><a href="#servicos">Penteados</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (11) 9 9999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@bellacapelli.com.br</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella Capelli Studio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
